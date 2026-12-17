@@ -2054,5 +2054,21 @@
     "opening": "19 Nov 26",
     "closing": "",
     "link": "https://app.the-trackr.com/company/welltower"
+  },
+  "[\"william blair\", \"investment banking summer 2027 analyst\\n3\"]": {
+    "category": "Middle Market",
+    "company": "William Blair",
+    "programme": "Investment Banking Summer 2027 Analyst\n3",
+    "opening": "17 Dec 26",
+    "closing": "15 Jan 27",
+    "link": "https://app.the-trackr.com/company/william-blair"
+  },
+  "[\"burford capital\", \"2027 summer analyst\"]": {
+    "category": "Buy-Side",
+    "company": "Burford Capital",
+    "programme": "2027 Summer Analyst",
+    "opening": "17 Dec 26",
+    "closing": "",
+    "link": "https://app.the-trackr.com/company/burford-capital"
   }
 }
