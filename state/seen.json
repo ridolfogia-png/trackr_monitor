@@ -1059,7 +1059,7 @@
     "category": "Buy-Side",
     "company": "LMR Partners",
     "programme": "Investments Summer Internship 2027",
-    "opening": "",
+    "opening": "23 Dec 26",
     "closing": "",
     "link": "https://app.the-trackr.com/company/lmr-partners"
   },
@@ -2094,5 +2094,13 @@
     "opening": "21 Dec 26",
     "closing": "11 Jan 27",
     "link": "https://app.the-trackr.com/company/td-securities"
+  },
+  "[\"sculptor capital management\", \"real estate intern, acquisitions (ny-based, london track) – summer 2028\"]": {
+    "category": "Buy-Side",
+    "company": "Sculptor Capital Management",
+    "programme": "Real Estate Intern, Acquisitions (NY-based, London Track) – Summer 2028",
+    "opening": "23 Dec 26",
+    "closing": "",
+    "link": "https://app.the-trackr.com/company/sculptor-capital-management"
   }
 }
